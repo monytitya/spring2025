@@ -1,0 +1,18 @@
+IOC : Inversion Of Control
+
+
+Spring framework : core, beans, context, expression, language, AOP, Aspects, Instrumentation, JDBC, ORM, OXM, JMS
+
+The core concept spring : Core, Beans, Context, Expression languages
+
+------------------- Spring container -------------
+- Beans Factory
+- ApplicationContext
+
+
+
+Configuration Spring Container:
+- XML configaration file
+- Java Annotation
+- Java Source Code
+
